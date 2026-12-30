@@ -1,0 +1,31 @@
+
+.para{
+    color: aquamarine;
+    text-decoration:wavy;
+    text-align: right;
+}
+#stone{
+    height: 150px;
+    width: 150px;
+}
+#paper{
+    height: 150px;
+    width: 150px;
+}
+#sc{
+    height: 150px;
+    width: 150px;
+}
+button img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+#container{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap:70px;
+}
